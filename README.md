@@ -1,5 +1,3 @@
-# log-archivel
-
 # Project Idea by Roadmap.sh
 
 https://roadmap.sh/projects/log-archive-tool
